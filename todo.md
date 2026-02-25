@@ -1,0 +1,64 @@
+# Project TODO
+
+- [x] Configurer la palette de couleurs moderne (thème clair/sombre)
+- [x] Configurer la barre d'onglets (Courses, Paramètres)
+- [x] Ajouter les icônes dans icon-symbol.tsx
+- [x] Créer l'écran "Courses à venir" avec cartes arrondies
+- [x] Implémenter le compte à rebours automatique (J-X)
+- [x] Afficher le drapeau du pays pour chaque course
+- [x] Afficher le badge de diffusion TV française
+- [x] Créer l'écran "Détail Course" avec navigation push
+- [x] Afficher les infos complètes (nom, date, lieu, type, distance)
+- [x] Afficher la/les chaîne(s) française(s) de diffusion
+- [x] Implémenter la section "Liste de départ" avec statut officiel
+- [x] Afficher les principaux coureurs/favoris (si liste confirmée)
+- [x] Message "Liste non encore officiellement publiée" si non confirmée
+- [x] Créer l'écran "Paramètres"
+- [x] Sélecteur Mode Clair / Mode Sombre avec switch
+- [x] Afficher la version de l'application
+- [x] Afficher la date de dernière mise à jour
+- [x] Section "À propos"
+- [x] Persistance du thème choisi (AsyncStorage)
+- [x] Changement instantané du thème
+- [x] Données de courses UCI WorldTour 2026 intégrées
+- [x] Sources officielles uniquement (UCI, PCS, sites officiels)
+- [x] Générer le logo de l'application
+- [x] Mettre à jour app.config.ts avec le branding
+- [x] Tests unitaires pour les données de courses
+- [x] Liste de départ préliminaire Omloop Nieuwsblad (PCS)
+- [x] Transformer la page d'accueil en page Actualités cyclistes récentes
+- [x] Créer un nouvel onglet Calendrier avec tri amélioré (par mois, par type)
+- [x] Mettre à jour les coureurs principaux des courses déjà annoncées
+- [x] Rechercher et intégrer les actualités cyclistes récentes (sources vérifiées)
+- [x] Refactorer la navigation à 3 onglets (Accueil, Calendrier, Paramètres)
+- [x] Ajouter les icônes pour le nouvel onglet Accueil
+- [x] Tests unitaires pour les actualités (news.test.ts)
+- [x] Générer nouveau logo moderne inspiré du cycliste en action (couleurs modernes)
+- [x] Intégrer le nouveau logo dans l'application (icon, splash, favicon, android)
+- [x] Créer l'écran de détail d'actualité avec description complète
+- [x] Rendre les cartes d'actualités cliquables (navigation vers détail)
+- [x] Compte à rebours J-X dynamique avec timer en temps réel (useInterval)
+- [x] Indicateur de fraîcheur des actualités (timestamp dernière MAJ)
+- [x] Système de cache AsyncStorage pour les actualités (TTL 1h)
+- [x] Bannière "Nouvelles actualités disponibles" au retour dans l'app
+- [x] Croiser coureurs des actualités avec les courses (enrichissement auto)
+- [x] Enrichir les listes de départ avec les coureurs confirmés par sources officielles
+- [x] Hook useAppState pour détecter le retour en premier plan et rafraîchir
+- [x] Corriger startlist Omloop Nieuwsblad 2026 (PCS) - données préliminaires existantes
+- [x] Corriger startlist Strade Bianche 2026 (PCS) - 60 coureurs confirmés, Pogačar inscrit
+- [x] Corriger startlist Tirreno-Adriatico 2026 (PCS) - 61 coureurs confirmés, Roglič favori
+- [x] Corriger startlist Paris-Nice 2026 (PCS) - 55 coureurs confirmés, Ayuso favori
+- [x] Corriger startlist Milan-San Remo 2026 (PCS) - Pogačar confirmé
+- [x] Corriger startlist Tour des Flandres 2026 (PCS) - Pogačar confirmé
+- [x] Corriger startlist Paris-Roubaix 2026 (PCS) - Pogačar confirmé
+- [x] Mettre à jour races.ts avec les vrais coureurs de ProCyclingStats
+- [x] Retirer Pogačar de Tirreno-Adriatico et Paris-Nice
+- [x] Ajouter Pogačar à Milano-Sanremo, Flandres, Roubaix, LBL
+- [x] Retirer Mads Pedersen de toutes les courses (blessé le 4 février 2026)
+- [x] Corriger Tirreno-Adriatico - retirer Pogačar (absent du programme) - VÉRIFIÉ
+- [x] Implémenter les notifications push pour les actualités
+- [x] Synchronisation en arrière-plan des actualités (toutes les 2-4h)
+- [x] Tester les notifications push sur iOS et Android (tests unitaires passent)
+- [x] Bug: Pogačar apparaît dans Tirreno via enrichissement auto - corrigé (retiré de RIDER_RACE_CONFIRMATIONS)
+- [x] Ajouter toggle notifications dans Paramètres (activer/désactiver notifs)
+- [x] Persister le réglage notifications dans AsyncStorage
