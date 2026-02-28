@@ -23,8 +23,6 @@ const RSS_SOURCES: RSSSource[] = [
   { name: "DirectVelo", url: "https://www.directvelo.com/rss" },
   { name: "Velo101", url: "https://www.velo101.com/feed/" },
   { name: "TotalVelo", url: "https://www.total-velo.com/rss" },
-  { name: "Eurosport", url: "https://www.eurosport.fr/cyclisme/rss.xml" },
-  { name: "L'Équipe", url: "https://www.lequipe.fr/rss/actu_rss_Cyclisme.xml" },
 ];
 
 /* =========================
@@ -172,7 +170,7 @@ async function fetchFromSource(source: RSSSource): Promise<NewsItem[]> {
     const feed = await parser.parseURL(source.url);
     const items: NewsItem[] = [];
 
-    for (const entry of feed.items.slice(0, 20)) {
+    for (const entry of feed.items.slice(0, 100)) {
       if (!entry.title) continue;
 
       const title = stripHtml(entry.title);
